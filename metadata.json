@@ -1,0 +1,6 @@
+{
+  "name": "CrowdSec Access Notice",
+  "description": "Lightweight static block page informing visitors they have been blocked by CrowdSec detection, ready for GitHub and Cloudflare Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
