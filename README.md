@@ -12,6 +12,8 @@ A lightweight static website informing visitors that their request has been bloc
    - **Build output directory**: `dist`
 4. Click **Save and Deploy**.
 
+Cloudflare Pages automatically detects `functions/[[path]].ts` and serves the block page with an **HTTP 403 Forbidden** status code for all page routes while allowing static CSS/JS assets under `/assets/` to load with `200 OK`.
+
 ## Optional URL Query Parameters
 
 If your CrowdSec bouncer or Cloudflare rule redirects blocked traffic to this page, you can append optional query parameters to display additional context:
