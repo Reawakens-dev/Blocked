@@ -7,7 +7,7 @@ A lightweight static website informing visitors that their request has been bloc
 1. Push this repository to GitHub.
 2. In the Cloudflare Dashboard, open **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
 3. Select your repository and configure the build settings:
-   - **Framework preset**: `Vite`
+   - **Framework preset**: `None` (or `React (Vite)` if listed)
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
 4. Click **Save and Deploy**.
